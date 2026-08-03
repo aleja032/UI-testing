@@ -1,0 +1,17 @@
+{
+  "name": "qa-ui-pixelmatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:v2": "cross-env VISUAL_TARGET=pages/v2.html npx playwright test",
+    "update": "npx playwright test --update-snapshots"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^24.0.0",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.0.0"
+  }
+}

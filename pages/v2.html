@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nimbus — Landing v1</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #e2e8f0;
+      color: #81ca0c;
+    }
+    .header {
+      background: #1e293b;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 32px;
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .brand span {
+      color: #38bdf8;
+    }
+    .nav {
+      display: flex;
+      gap: 4px;
+    }
+    .nav a {
+      padding: 28px 40px;
+      color: #cbd5e1;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .nav a:hover {
+      background: #334155;
+      color: #ffffff;
+    }
+    .hero {
+      background: #f1f5f9;
+      text-align: center;
+      padding: 56px 32px 48px;
+    }
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+    .hero h1 span {
+      color: #2563eb;
+    }
+    .hero p {
+      margin: 16px auto 0;
+      max-width: 640px;
+      font-size: 17px;
+      color: #475569;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 24px;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 12px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .features {
+      display: flex;
+      gap: 24px;
+      padding: 40px 32px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+      flex: 1;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14px;
+      color: #64748b;
+      line-height: 1.5;
+    }
+    .footer {
+      background: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 16px 32px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="brand">Nimbus<span>UI</span></div>
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Pixel-perfect <span>UI testing</span></h1>
+    <p>Ship confident visual changes with Playwright + pixelmatch.</p>
+    <a class="cta" href="#">Get started</a>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>Baselines</h3>
+      <p>Golden screenshots committed to the repo for every stable page.</p>
+    </div>
+    <div class="card">
+      <h3>Diffs</h3>
+      <p>Pixel-level comparison isolates exactly which region changed.</p>
+    </div>
+    <div class="card">
+      <h3>CI</h3>
+      <p>Automated checks on every push; artifacts uploaded on failure.</p>
+    </div>
+  </section>
+
+  <footer class="footer">© 2026 Nimbus. Crafted with Playwright &amp; pixelmatch.</footer>
+</body>
+</html>
